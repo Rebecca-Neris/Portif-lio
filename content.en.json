@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "lang": "en",
+    "ready": false,
+    "note": "English version is planned and structured but not translated yet. Technical content must be reviewed by Rebecca before publication. When ready, copy the structure of content.pt.json here and set meta.ready to true."
+  },
+  "ui": {
+    "langSoon": "The English version is being prepared."
+  }
+}

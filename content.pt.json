@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "lang": "pt-BR",
+    "ready": true,
+    "siteTitle": "Rebecca Neris | Tecnologia de Alimentos e Agronegócio"
+  },
+  "person": {
+    "name": "Rebecca Neris",
+    "title": "Tecnologia de Alimentos e Agronegócio | Qualidade | Segurança dos Alimentos | Processos e Produção",
+    "linkedin": "https://www.linkedin.com/in/rebecca-neris",
+    "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6335980890082346",
+    "email": "",
+    "phrase": "Antes de corrigir uma falha, quero compreender o processo que permitiu que ela acontecesse."
+  },
+  "ui": {
+    "navProjects": "Projetos",
+    "navAbout": "Sobre mim",
+    "seeHow": "Veja como",
+    "readFull": "Ler projeto completo",
+    "presentation": "Modo apresentação",
+    "comingSoon": "Em breve",
+    "viewProject": "Ver projeto",
+    "close": "Fechar",
+    "prev": "Slide anterior",
+    "next": "Próximo slide",
+    "all": "Todos",
+    "backHome": "Voltar aos projetos",
+    "featured": "Projeto em destaque",
+    "emailAria": "E-mail (endereço a inserir)",
+    "emailPending": "[A CONFIRMAR: endereço de e-mail]",
+    "langSoon": "A versão em inglês está em preparação.",
+    "langGroup": "Idioma",
+    "skip": "Ir para o conteúdo",
+    "loadError": "Não foi possível carregar o conteúdo do site. Se você abriu o arquivo direto do computador, publique a pasta no Netlify ou abra por um servidor local.",
+    "notFound": "Projeto não encontrado.",
+    "othersTitle": "Outros projetos",
+    "filterGroup": "Filtrar por categoria",
+    "presentHint": "Use as setas do teclado para navegar e Esc para fechar.",
+    "slideOf": "Slide",
+    "statusDone": "Concluído",
+    "statusOngoing": "Em andamento",
+    "forecast": "previsão",
+    "pendingNote": "Trechos marcados em vermelho ainda precisam de informação sua."
+  },
+  "home": {
+    "eyebrow": ["Tecnologia de Alimentos e Agronegócio", "Qualidade · Segurança dos Alimentos · Processos e Produção"],
+    "bioShort": "Estudo Tecnologia de Alimentos e Gestão do Agronegócio para entender a cadeia inteira, do campo ao consumidor. Atuo com qualidade, assuntos regulatórios e processos, e desenvolvo produtos e pesquisa aplicada.",
+    "heroPhoto": { "id": "DEST-01", "ratio": "4-5", "label": "Foto profissional sua ou imagem de destaque (laboratório ou processo)" },
+    "pillars": ["Investigação", "Organização", "Conformidade", "Integração"],
+    "featuredId": "biscoitossauro",
+    "projectsTitle": "Projetos",
+    "projectsIntro": "Desenvolvimento de produto, pesquisa e processos. Cada projeto é contado em oito blocos, do contexto à reflexão.",
+    "filters": [
+      { "key": "produto", "label": "Desenvolvimento de produto" },
+      { "key": "pesquisa", "label": "Pesquisa científica" },
+      { "key": "processos", "label": "Qualidade e processos" },
+      { "key": "agro", "label": "Agronegócio" }
+    ],
+    "chain": {
+      "title": "Do campo ao consumidor",
+      "intro": "A qualidade começa na origem da matéria-prima e atravessa produção, transporte, armazenamento, beneficiamento, processamento e controle até o produto final. É essa cadeia que o portfólio conecta.",
+      "steps": [
+        { "name": "Produção agropecuária", "caption": "Campo, frutas, hortaliças, grãos, animais", "photo": { "id": "CAD-1", "ratio": "1-1", "label": "Campo, frutas, hortaliças, grãos ou animais" } },
+        { "name": "Matéria-prima", "caption": "Recebimento e inspeção", "photo": { "id": "CAD-2", "ratio": "1-1", "label": "Matérias-primas" } },
+        { "name": "Beneficiamento", "caption": "Preparo e transformação", "photo": { "id": "CAD-3", "ratio": "1-1", "label": "Beneficiamento" } },
+        { "name": "Indústria", "caption": "Processos e equipamentos", "photo": { "id": "CAD-4", "ratio": "1-1", "label": "Equipamentos e processos industriais" } },
+        { "name": "Qualidade e segurança", "caption": "Análises, conformidade, documentação", "photo": { "id": "CAD-5", "ratio": "1-1", "label": "Laboratório e atividades de qualidade" }, "highlight": true },
+        { "name": "Produto final", "caption": "Produtos industrializados", "photo": { "id": "CAD-6", "ratio": "1-1", "label": "Produto final" } },
+        { "name": "Consumidor", "caption": "Onde a cadeia se completa", "photo": { "id": "CAD-7", "ratio": "1-1", "label": "Imagem ilustrativa do consumidor ou do produto na mesa (marcar como ilustrativa)" } }
+      ]
+    },
+    "aboutTeaser": {
+      "title": "Sobre mim",
+      "text": "Estudo Tecnologia de Alimentos e Gestão do Agronegócio e sigo a cadeia da matéria-prima ao produto final. Atuei em qualidade, assuntos regulatórios e produção: inspeção de matérias-primas, análises físico-químicas e microbiológicas, documentação técnica e organização de processos. Também desenvolvo produtos e pesquisa, de um biscoito infantil sem glúten a um estudo sobre própolis de mandaçaia na conservação de morangos.",
+      "button": "Conhecer minha trajetória",
+      "timelineTitle": "Formação, em ordem cronológica"
+    }
+  },
+  "projects": [
+    {
+      "id": "biscoitossauro",
+      "status": "active",
+      "filterKey": "produto",
+      "category": "Desenvolvimento de produto",
+      "kicker": "Desenvolvimento de produto · TCC da formação técnica",
+      "title": "Biscoitossauro",
+      "summary": "Biscoito infantil com menos açúcar, corantes naturais e sem glúten.",
+      "intro": "Biscoito infantil com redução de açúcares, corantes naturais e formulação sem glúten, desenvolvido como Trabalho de Conclusão de Curso da formação técnica em Alimentos.",
+      "link": { "label": "Instagram do projeto (@biscoito.sauro)", "url": "https://www.instagram.com/biscoito.sauro/" },
+      "photos": [
+        { "id": "BISC-01", "ratio": "5-4", "label": "Produto final" },
+        { "id": "BISC-02", "ratio": "4-3", "label": "Desenvolvimento e formulação (bancada, preparo)" },
+        { "id": "BISC-03", "ratio": "4-3", "label": "Identidade visual do projeto" }
+      ],
+      "blocks": [
+        {
+          "key": "contexto", "title": "Contexto", "photo": "BISC-01",
+          "paragraphs": [
+            "Trabalho de Conclusão de Curso da formação técnica em Alimentos, no SENAI Horácio Augusto da Silveira (Barra Funda, São Paulo).",
+            "O produto é um biscoito infantil com três eixos: redução de açúcares, uso de corantes naturais e formulação sem glúten."
+          ]
+        },
+        {
+          "key": "problema", "title": "Desafio",
+          "paragraphs": [
+            "Propor a reformulação de um biscoito voltado ao público infantil, combinando menos açúcar, corantes naturais e ausência de glúten.",
+            "[A APROFUNDAR: justificativa do TCC e problema de partida, nas suas palavras]"
+          ]
+        },
+        {
+          "key": "discovery", "title": "Discovery",
+          "paragraphs": ["[A APROFUNDAR: referências, legislação consultada e levantamento de produtos similares que embasaram o projeto]"]
+        },
+        {
+          "key": "papel", "title": "Meu papel",
+          "paragraphs": ["Desenvolvimento acadêmico do produto e da proposta de reformulação.", "[A APROFUNDAR: se o trabalho foi individual ou em grupo e quais etapas foram suas]"]
+        },
+        {
+          "key": "processo", "title": "Processo", "photo": "BISC-02",
+          "paragraphs": ["Desenvolvimento do produto, definição das características da formulação e reformulação orientada ao público infantil.", "[A APROFUNDAR: etapas do desenvolvimento e testes realizados. Avalie o que pode ser exibido publicamente]"]
+        },
+        {
+          "key": "solucao", "title": "Solução", "photo": "BISC-03",
+          "paragraphs": ["Um biscoito infantil com redução de açúcares, corantes naturais e formulação sem glúten, apresentado com identidade visual própria do projeto."]
+        },
+        {
+          "key": "impacto", "title": "Impacto",
+          "paragraphs": ["[DADO NÃO INFORMADO: resultados de avaliação, aceitação ou análises, caso existam e possam ser divulgados]"],
+          "note": "O produto não é apresentado como comercializado."
+        },
+        {
+          "key": "reflexao", "title": "Reflexão",
+          "paragraphs": ["[A APROFUNDAR: o que o projeto ensinou sobre reformulação de produtos e sobre como equilibrar redução de açúcar, corantes naturais e ausência de glúten]"]
+        }
+      ]
+    },
+    {
+      "id": "pasta-de-amendoim",
+      "status": "active",
+      "filterKey": "produto",
+      "category": "Desenvolvimento de produto",
+      "kicker": "Desenvolvimento de produto · projeto institucional",
+      "title": "Pasta de amendoim",
+      "summary": "Processo e textura de uma pasta 100% amendoim: cremosidade e uniformidade.",
+      "intro": "Projeto institucional de desenvolvimento de produto, voltado ao desenvolvimento e à melhoria da textura de pasta de amendoim 100%.",
+      "photos": [
+        { "id": "PASTA-01", "ratio": "4-3", "label": "Matéria-prima (amendoim)" },
+        { "id": "PASTA-02", "ratio": "4-3", "label": "Equipamento de processamento" },
+        { "id": "PASTA-03", "ratio": "4-3", "label": "Textura da pasta" }
+      ],
+      "blocks": [
+        {
+          "key": "contexto", "title": "Contexto", "photo": "PASTA-01",
+          "paragraphs": [
+            "Projeto institucional de desenvolvimento de produto, não um projeto de estágio.",
+            "O foco é o desenvolvimento e a melhoria da textura de uma pasta de amendoim 100%, a partir da matéria-prima e do processo."
+          ]
+        },
+        {
+          "key": "problema", "title": "Desafio tecnológico",
+          "paragraphs": ["Buscar cremosidade e uniformidade em uma pasta feita apenas de amendoim, sem ingredientes adicionais.", "[A APROFUNDAR: o que a textura inicial apresentava e o critério usado para considerá-la adequada]"]
+        },
+        {
+          "key": "discovery", "title": "Discovery",
+          "paragraphs": ["Análise da matéria-prima e do equipamento de processamento disponível.", "[A APROFUNDAR: tipo de amendoim, referências consultadas e produtos de comparação]"]
+        },
+        {
+          "key": "papel", "title": "Meu papel",
+          "paragraphs": ["[A APROFUNDAR: suas responsabilidades no projeto, em que etapas atuou e com quem trabalhou]"]
+        },
+        {
+          "key": "processo", "title": "Processo", "photo": "PASTA-02",
+          "paragraphs": ["Desenvolvimento do processo com equipamento de processamento, avaliação de textura e ajustes em busca de cremosidade e uniformidade.", "[A APROFUNDAR: etapas do processo, na medida em que puderem ser divulgadas]"]
+        },
+        {
+          "key": "solucao", "title": "Solução", "photo": "PASTA-03",
+          "paragraphs": ["Desenvolvimento e validação do processo para obter uma pasta cremosa e uniforme.", "[A APROFUNDAR: como a validação foi feita]"]
+        },
+        {
+          "key": "impacto", "title": "Impacto",
+          "paragraphs": ["[DADO NÃO INFORMADO: resultados de textura ou avaliação que possam ser apresentados]"],
+          "note": "O produto não é apresentado como comercializado e nenhum resultado é afirmado sem registro."
+        },
+        {
+          "key": "reflexao", "title": "Reflexão",
+          "paragraphs": ["[A APROFUNDAR: o que o projeto mostrou sobre a relação entre matéria-prima, equipamento e textura]"]
+        }
+      ]
+    },
+    {
+      "id": "propolis-morangos",
+      "status": "active",
+      "filterKey": "pesquisa",
+      "category": "Pesquisa científica",
+      "kicker": "Iniciação científica · pesquisa em andamento",
+      "title": "Própolis de mandaçaia e morangos",
+      "summary": "Iniciação científica sobre o potencial antimicrobiano do extrato e a conservação de morangos frescos.",
+      "intro": "Assessment of the Antimicrobial Potential of Mandaçaia Bee Propolis Extract (Melipona quadrifasciata) and Its Effect on the Preservation of Fresh Strawberries (BRS DC25 Fênix).",
+      "photos": [
+        { "id": "PROP-01", "ratio": "4-3", "label": "Morangos (imagem sem dados ou protocolos)" },
+        { "id": "PROP-02", "ratio": "4-3", "label": "Material de estudo ou registro autorizado, sem informação metodológica" }
+      ],
+      "blocks": [
+        {
+          "key": "contexto", "title": "Contexto científico", "photo": "PROP-01",
+          "paragraphs": [
+            "Pesquisa sobre o potencial antimicrobiano do extrato de própolis de abelha mandaçaia e sua aplicação no estudo da conservação de morangos frescos da cultivar BRS DC25 Fênix.",
+            "O interesse está nos compostos bioativos e na relação entre própolis e conservação de alimentos."
+          ]
+        },
+        {
+          "key": "problema", "title": "Desafio científico",
+          "paragraphs": ["Investigar se o extrato apresenta potencial antimicrobiano e como ele se relaciona com a conservação de morangos frescos, um produto muito perecível.", "[A APROFUNDAR: pergunta de pesquisa e hipótese, no nível que puder ser divulgado]"]
+        },
+        {
+          "key": "discovery", "title": "Discovery",
+          "paragraphs": ["Estudo do contexto científico sobre compostos bioativos e antimicrobianos aplicados à conservação de alimentos.", "[A APROFUNDAR: referências e lacunas que motivaram o estudo]"]
+        },
+        {
+          "key": "papel", "title": "Meu papel",
+          "paragraphs": ["Desenvolvimento da pesquisa experimental, com elaboração de protocolos e planejamento experimental."],
+          "note": "O extrato hidroalcoólico e as informações de caracterização físico-química, microbiológica e de compostos e polifenóis são fornecidos pela empresa Abelha Brasil. Essas análises de caracterização não são atribuídas a mim."
+        },
+        {
+          "key": "processo", "title": "Processo", "photo": "PROP-02",
+          "paragraphs": ["Planejamento das avaliações microbiológicas, físico-químicas e sensoriais, incluindo o acompanhamento do potencial antimicrobiano, das características de qualidade dos morangos e da sua aparência."],
+          "note": "Por confidencialidade científica, não são divulgados concentrações, formulações, condições experimentais, protocolos completos, tempos, parâmetros metodológicos nem dados preliminares."
+        },
+        {
+          "key": "solucao", "title": "Frente de pesquisa",
+          "paragraphs": ["A pesquisa está em andamento. O objetivo é gerar conhecimento sobre o uso do extrato como alternativa para a conservação de morangos frescos."]
+        },
+        {
+          "key": "impacto", "title": "Relevância tecnológica",
+          "paragraphs": ["O estudo se conecta à busca por alternativas baseadas em compostos bioativos para conservar alimentos perecíveis.", "Resultados ainda não foram obtidos ou divulgados. Não se afirma eficácia antimicrobiana comprovada nem aumento de vida útil."]
+        },
+        {
+          "key": "reflexao", "title": "Competências desenvolvidas",
+          "paragraphs": ["Planejamento experimental, elaboração de protocolos e visão integrada entre microbiologia, físico-química e análise sensorial.", "[A APROFUNDAR: o que você aprendeu até aqui sobre fazer pesquisa aplicada]"]
+        }
+      ]
+    },
+    {
+      "id": "maracujazeiro-alto-tiete",
+      "status": "soon",
+      "filterKey": "agro",
+      "category": "Agronegócio",
+      "title": "Maracujazeiro no Alto Tietê",
+      "summary": "Viabilidade produtiva e agronegócio regional."
+    },
+    {
+      "id": "sensores-resfriamento",
+      "status": "soon",
+      "filterKey": "processos",
+      "category": "Tecnologia e processos",
+      "title": "Sensores e resfriamento para potes de chocolate",
+      "summary": "Proposta de controle de processo e conservação."
+    },
+    {
+      "id": "lab-fisico-quimico",
+      "status": "soon",
+      "filterKey": "processos",
+      "category": "Qualidade e processos",
+      "title": "Planejamento de laboratório físico-químico",
+      "summary": "Proposta de layout e especificação de equipamentos."
+    }
+  ],
+  "about": {
+    "title": "Sobre mim",
+    "intro": "Formação técnica e superior, experiências em qualidade, regulatório e produção, pesquisa e uma visão integrada da indústria de alimentos e do agronegócio.",
+    "bio": {
+      "title": "Biografia",
+      "photo": { "id": "SOBRE-01", "ratio": "4-5", "label": "Foto profissional sua" },
+      "paragraphs": [
+        "Minha formação une Tecnologia de Alimentos e Gestão do Agronegócio para olhar a cadeia inteira, da produção agropecuária ao consumidor.",
+        "Na prática, passei por qualidade, regulatório e produção: planejei a estrutura de um laboratório, elaborei Manual de Boas Práticas e POPs e propus melhorias de processo.",
+        "Na pesquisa, estudo compostos bioativos como alternativa para conservar alimentos. Busco conectar ciência, processo e gestão."
+      ],
+      "traits": ["Analítica", "Investigativa", "Criativa", "Observadora", "Organizada", "Metódica", "Comunicativa", "Colaborativa", "Proativa", "Independente", "Técnica", "Científica", "Estratégica", "Articuladora", "Inovadora"],
+      "valuesTitle": "Valores",
+      "values": ["Ética", "Respeito", "Responsabilidade", "Transparência", "Integridade", "Segurança dos alimentos", "Compromisso com a ciência", "Qualidade", "Sustentabilidade", "Aprendizado contínuo"]
+    },
+    "education": {
+      "title": "Formação acadêmica",
+      "intro": "Uma trajetória integrada, e não cursos isolados.",
+      "items": [
+        {
+          "year": "2023", "status": "done",
+          "title": "Auxiliar em Agroecologia",
+          "institution": "IFRO",
+          "details": []
+        },
+        {
+          "year": "2024", "status": "done",
+          "title": "Técnica em Alimentos",
+          "institution": "SENAI Horácio Augusto da Silveira, campus Barra Funda, São Paulo",
+          "details": ["Reformulação de formulações", "Compreensão e reestruturação de processos", "Identificação de contaminações", "Análises físico-químicas", "Análises microbiológicas", "Tecnologia e processamento de alimentos"],
+          "photo": { "id": "FORM-01", "ratio": "4-3", "label": "Aula prática ou laboratório do SENAI" }
+        },
+        {
+          "year": "2027", "status": "ongoing", "forecast": true,
+          "title": "Gestão em Agronegócio",
+          "institution": "Fatec de Mogi das Cruzes",
+          "details": ["Cadeia produtiva", "Pré-porteira, dentro da porteira e pós-porteira", "Produção agropecuária", "Gestão de matérias-primas", "Beneficiamento", "Relação entre produção, indústria e consumidor", "Visão gerencial e empresarial"],
+          "photo": { "id": "FORM-02", "ratio": "4-3", "label": "Atividade da Fatec ou visita técnica (campo, produção)" }
+        },
+        {
+          "year": "2028", "yearLabel": "2º semestre de 2028", "status": "ongoing", "forecast": true,
+          "title": "Tecnologia em Alimentos",
+          "institution": "SENAI Horácio Augusto da Silveira, campus Barra Funda",
+          "details": ["Equipamentos industriais", "Gestão, escolha e especificação de equipamentos", "Estruturação de plantas industriais", "Produção de óleos", "Gestão de grãos", "Processos de beneficiamento e transformação"],
+          "photo": { "id": "FORM-03", "ratio": "4-3", "label": "Equipamentos industriais ou aula prática do tecnólogo" }
+        }
+      ],
+      "differentialTitle": "Diferencial acadêmico",
+      "differential": ["Formação técnica e prática", "Tecnologia e processos industriais", "Gestão e visão empresarial", "Agronegócio e cadeia produtiva"]
+    },
+    "experience": {
+      "title": "Experiências profissionais",
+      "intro": "Selecione uma experiência na linha do tempo. Cada item separa o que foi realizado, acompanhado ou proposto.",
+      "items": [
+        {
+          "id": "brasil-frutti",
+          "company": "Brasil Frutti",
+          "role": "Auxiliar da Qualidade",
+          "period": "Janeiro a abril de 2026",
+          "short": "jan a abr 2026",
+          "groups": [
+            { "label": "Atividades realizadas", "kind": "done", "items": ["Recolhimento de matérias-primas", "Realização de análises", "Identificação de problemas e desenvolvimento de respostas e soluções"] },
+            { "label": "Planejamento desenvolvido por mim", "kind": "plan", "items": ["Planejamento de laboratório de análises físico-químicas", "Avaliação de um ambiente laboratorial existente, mas inadequado às atividades previstas", "Proposta de layout considerando a segurança dos colaboradores", "Pesquisa e especificação de equipamentos", "Busca de fornecedores", "Planejamento de análises de umidade, proteínas e cinzas"] }
+          ],
+          "note": "A aquisição e a instalação dos equipamentos eram responsabilidade da empresa e do setor financeiro.",
+          "photos": [
+            { "id": "BF-01", "ratio": "4-3", "label": "Matérias-primas" },
+            { "id": "BF-02", "ratio": "4-3", "label": "Atividades de qualidade ou laboratório" },
+            { "id": "BF-03", "ratio": "4-3", "label": "Planejamento de layout e equipamentos, se houver registro" }
+          ]
+        },
+        {
+          "id": "natural-da-terra",
+          "company": "Natural da Terra",
+          "role": "Inspetora da Qualidade",
+          "period": "Abril a julho de 2026",
+          "short": "abr a jul 2026",
+          "groups": [
+            { "label": "Atividades realizadas", "kind": "done", "items": ["Verificações diárias de matérias-primas", "Verificações relacionadas aos colaboradores", "Acompanhamento das atividades da qualidade"] },
+            { "label": "Participação em projeto", "kind": "participation", "items": ["Reorganização física do centro de distribuição, considerando a redução da área e o objetivo de agilizar o despacho de alimentos"] }
+          ],
+          "photos": [
+            { "id": "NT-01", "ratio": "4-3", "label": "Inspeção de matérias-primas" },
+            { "id": "NT-02", "ratio": "4-3", "label": "Rotina de qualidade" },
+            { "id": "NT-03", "ratio": "4-3", "label": "Centro de distribuição e organização física" }
+          ]
+        },
+        {
+          "id": "casa-do-chocolate",
+          "company": "Casa do Chocolate",
+          "role": "Estagiária",
+          "period": "Outubro a novembro de 2026",
+          "short": "out a nov 2026",
+          "groups": [
+            { "label": "Atividades realizadas", "kind": "done", "items": ["Análises de chocolates e amêndoas"] },
+            { "label": "Atividades acompanhadas", "kind": "follow", "items": ["Processos produtivos e compreensão do fluxo de produção", "Atividades de produção e qualidade"] },
+            { "label": "Observações", "kind": "plan", "items": ["Aspectos que poderiam ser reajustados em conjunto com a equipe da qualidade"] }
+          ],
+          "photos": [
+            { "id": "CC-01", "ratio": "4-3", "label": "Chocolates e amêndoas" },
+            { "id": "CC-02", "ratio": "4-3", "label": "Processo produtivo" },
+            { "id": "CC-03", "ratio": "4-3", "label": "Acompanhamento da qualidade" }
+          ]
+        },
+        {
+          "id": "scherbis",
+          "company": "Scherbi's",
+          "role": "Responsável pela Qualidade, Assuntos Regulatórios e Produção (cargo informado)",
+          "period": "Novembro a dezembro de 2026",
+          "short": "nov a dez 2026",
+          "groups": [
+            { "label": "Qualidade", "kind": "done", "items": ["Elaboração da documentação técnica da área", "Desenvolvimento do Manual de Boas Práticas", "Elaboração de procedimentos operacionais e POPs", "Elaboração de relatórios técnicos", "Coleta de amostras", "Planejamento e acompanhamento de análises físico-químicas e microbiológicas em alguns produtos", "Organização documental e estruturação de processos"] },
+            { "label": "Assuntos regulatórios", "kind": "done", "items": ["Elaboração e organização de documentos", "Avaliação de matérias-primas, ingredientes e produtos em relação aos requisitos aplicáveis", "Análise de conformidade regulatória", "Consulta a legislações e requisitos técnicos aplicáveis"] },
+            { "label": "Produção", "kind": "done", "items": ["Análise da estrutura produtiva", "Identificação de falhas e condições que poderiam ser melhoradas", "Reestruturação e organização de processos", "Avaliação da organização da área de dosometria"] },
+            { "label": "Propostas de melhoria", "kind": "plan", "items": ["Melhoria do sistema", "Contratação de estoquista", "Organização da área de dosometria", "Melhorias na estruturação dos processos"] }
+          ],
+          "note": "As propostas de melhoria são apresentadas como propostas, e não como melhorias implementadas.",
+          "photos": [
+            { "id": "SC-01", "ratio": "4-3", "label": "Produção (registro autorizado)" },
+            { "id": "SC-02", "ratio": "4-3", "label": "Organização de processos (sem dados internos)" },
+            { "id": "SC-03", "ratio": "4-3", "label": "Atividade técnica de qualidade (registro autorizado)" }
+          ]
+        }
+      ]
+    },
+    "results": {
+      "title": "Contribuições técnicas",
+      "intro": "Sem números inventados: o que importa aqui é o escopo do trabalho e o raciocínio aplicado.",
+      "items": [
+        { "title": "Planejamento de estrutura laboratorial", "desc": "Proposta de laboratório físico-químico, com avaliação do ambiente existente (Brasil Frutti)." },
+        { "title": "Proposta de layout e especificação de equipamentos", "desc": "Layout pensado na segurança dos colaboradores, com pesquisa de equipamentos e fornecedores (Brasil Frutti)." },
+        { "title": "Reorganização de centro de distribuição", "desc": "Participação na reorganização do espaço, com área reduzida e foco no despacho ágil de alimentos (Natural da Terra)." },
+        { "title": "Acompanhamento de processos produtivos", "desc": "Compreensão do fluxo de produção e observação de pontos de ajuste (Casa do Chocolate e Scherbi's)." },
+        { "title": "Estruturação documental de qualidade", "desc": "Documentação técnica, relatórios e organização de processos (Scherbi's)." },
+        { "title": "Manual de Boas Práticas e POPs", "desc": "Elaboração do manual e dos procedimentos operacionais (Scherbi's)." },
+        { "title": "Planejamento experimental", "desc": "Protocolos e planejamento da pesquisa sobre própolis de mandaçaia e morangos." },
+        { "title": "Projetos acadêmicos", "desc": "Biscoitossauro, no TCC da formação técnica, e projeto institucional de pasta de amendoim." },
+        { "title": "Produção científica", "desc": "Três artigos publicados, com referências a completar." }
+      ]
+    },
+    "skills": {
+      "title": "Competências técnicas e ferramentas",
+      "groups": [
+        { "title": "Qualidade e Segurança dos Alimentos", "items": ["Controle da qualidade", "Inspeção de matérias-primas", "Boas Práticas de Fabricação", "Manual de Boas Práticas", "POPs", "Documentação técnica", "Análises físico-químicas", "Análises microbiológicas", "Segurança dos alimentos", "Identificação de não conformidades"] },
+        { "title": "Tecnologia e Processos", "items": ["Processamento de alimentos", "Desenvolvimento de produtos", "Reformulação de formulações", "Avaliação de matérias-primas", "Equipamentos industriais", "Planejamento de processos", "Melhoria de processos produtivos"] },
+        { "title": "Assuntos Regulatórios", "items": ["Consulta à legislação de alimentos", "Requisitos regulatórios", "Conformidade de ingredientes e matérias-primas", "Documentação técnica e regulatória"] },
+        { "title": "Pesquisa e Desenvolvimento", "items": ["Planejamento experimental", "Pesquisa científica", "Desenvolvimento de produtos", "Avaliações sensoriais", "Análises laboratoriais"] },
+        { "title": "Agronegócio", "items": ["Cadeia produtiva", "Gestão de matérias-primas", "Produção agropecuária", "Beneficiamento", "Relação entre campo e indústria"] }
+      ],
+      "toolsTitle": "Ferramentas",
+      "tools": ["Excel", "Word", "PowerPoint", "Canva", "Power BI (em aprendizado)"]
+    },
+    "courses": {
+      "title": "Cursos complementares",
+      "items": [
+        { "name": "Curso de Bebidas", "org": "Instituto Federal", "year": "2024" },
+        { "name": "Curso de Regulação", "org": "IFRS", "year": "2006 [A CONFIRMAR: ano informado]" },
+        { "name": "Postura e Imagem Profissional e Comunicação com o Público", "org": "Fundação Bradesco", "year": "2022" },
+        { "name": "Polinização Agrícola", "org": "Embrapa", "year": "2005 [A CONFIRMAR: ano informado]" },
+        { "name": "Guia nº 16 da ANVISA", "org": "", "year": "2025" },
+        { "name": "Auxiliar em Qualidade", "org": "SENAI [A CONFIRMAR: instituição completa]", "year": "2025" },
+        { "name": "Power BI", "org": "", "year": "em andamento" }
+      ],
+      "languagesTitle": "Idiomas",
+      "languages": [
+        { "name": "Português", "level": "Brasil" },
+        { "name": "Espanhol", "level": "Intermediário" },
+        { "name": "Inglês", "level": "Intermediário" },
+        { "name": "Italiano", "level": "Básico" },
+        { "name": "Alemão", "level": "Básico" }
+      ]
+    },
+    "vision": {
+      "title": "Visão profissional",
+      "paragraphs": [
+        "A indústria de alimentos é uma cadeia de decisões técnicas, científicas, operacionais e gerenciais, e não apenas um ambiente de fabricação.",
+        "A qualidade começa na origem da matéria-prima, passa pelas condições de produção, transporte, armazenamento, beneficiamento, processamento e controle, e chega ao produto final e ao consumidor."
+      ],
+      "highlights": ["Integração entre campo e indústria", "Qualidade desde a origem", "Segurança dos alimentos", "Conformidade regulatória", "Controle de processos", "Desenvolvimento tecnológico", "Gestão de recursos", "Sustentabilidade", "Inovação", "Melhoria contínua"],
+      "pillarsTitle": "Pilares"
+    },
+    "goals": {
+      "title": "Objetivos de desenvolvimento",
+      "text": "Quero continuar aprendendo e aprofundar uma visão cada vez mais integrada dos processos industriais, com curiosidade científica e desenvolvimento técnico.",
+      "items": ["Pós-graduação em Gestão da Qualidade", "Pós-graduação em Processos Industriais", "Aprofundamento em Engenharia de Alimentos"],
+      "note": "São objetivos de desenvolvimento, e não formações concluídas."
+    },
+    "science": {
+      "title": "Produção científica e contato",
+      "text": "Três artigos publicados. As referências completas estão sendo reunidas.",
+      "publications": [
+        { "topic": "Embalagens e reciclagem", "pending": "[DADO NÃO INFORMADO: título oficial, periódico, ano e link]" },
+        { "topic": "Viabilidade da produção de maracujazeiro no Alto Tietê", "pending": "[DADO NÃO INFORMADO: título oficial, periódico, ano e link]" },
+        { "topic": "Agronegócio e agricultura familiar", "pending": "[DADO NÃO INFORMADO: título oficial, periódico, ano e link]" }
+      ],
+      "lattesLabel": "Currículo Lattes",
+      "contactTitle": "Contato",
+      "linkedinLabel": "LinkedIn",
+      "emailLabel": "E-mail"
+    }
+  }
+}
