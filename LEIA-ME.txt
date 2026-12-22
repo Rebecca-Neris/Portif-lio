@@ -1,0 +1,53 @@
+PORTFÓLIO REBECCA NERIS: COMO USAR
+===================================
+
+1) PUBLICAR NO NETLIFY
+   - Acesse https://app.netlify.com/drop
+   - Arraste a pasta "portfolio" inteira (o index.html precisa estar na raiz dela).
+   - Aguarde o endereço HTTPS.
+   - Crie uma conta gratuita para manter e administrar o site.
+   - Opcional: mude o nome do site e adicione domínio próprio nas configurações.
+   - Para atualizar: envie a pasta atualizada de novo (ou conecte ao GitHub).
+
+   ATENÇÃO: o site carrega o conteúdo de data/content.pt.json. Por isso NÃO funciona
+   se você abrir o index.html com duplo clique (protocolo file://). Teste pelo Netlify
+   ou por um servidor local (na pasta: python3 -m http.server 8000).
+
+2) CAIXAS DE FOTO (ESPAÇOS RESERVADOS)
+   Cada foto prevista aparece como uma caixa listrada com um CÓDIGO, o que é a foto
+   e o formato sugerido. Exemplos: BF-01 (Brasil Frutti), BISC-02 (Biscoitossauro).
+
+   Para trocar uma caixa por foto real:
+   a) Coloque a imagem em assets/images/<pasta>/ (ex.: assets/images/biscoitossauro/BISC-01.jpg).
+      Prefira JPG ou WebP, com até ~400 KB.
+   b) Em data/content.pt.json, ache o código (ex.: "BISC-01") e acrescente os campos
+      "src", "alt" e, se quiser, "caption":
+        { "id": "BISC-01", "ratio": "5-4", "label": "Produto final",
+          "src": "assets/images/biscoitossauro/BISC-01.jpg",
+          "alt": "Descrição da imagem", "caption": "Legenda técnica" }
+   Quando existe "src", a caixa vira foto (com zoom ao clicar).
+   Quando o mesmo código aparece em mais de um lugar (ex.: fotos de projeto), altere em cada um.
+
+   Códigos: DEST-01 (destaque da Home) · CAD-1 a CAD-7 (cadeia produtiva)
+   BISC-01..03 · PASTA-01..03 · PROP-01..02
+   FORM-01..03 (formação) · SOBRE-01 (sua foto)
+   BF-01..03 (Brasil Frutti) · NT-01..03 (Natural da Terra)
+   CC-01..03 (Casa do Chocolate) · SC-01..03 (Scherbi's)
+
+   Cuidado com fotos de Scherbi's e da pesquisa de própolis: sem documentos internos,
+   dados de funcionários, protocolos ou informações confidenciais.
+
+3) PENDÊNCIAS (em vermelho no site)
+   Trechos [A APROFUNDAR], [DADO NÃO INFORMADO] e [A CONFIRMAR] aparecem destacados
+   em vermelho. Edite o texto em data/content.pt.json e apague o marcador.
+   Antes de publicar de vez, resolva todos.
+   Pendentes principais: e-mail (person.email), artigos publicados, anos dos cursos de
+   Regulação (IFRS) e Polinização (Embrapa), instituição do curso Auxiliar em Qualidade
+   (SENAI), e os trechos dos cases.
+
+4) INGLÊS
+   data/content.en.json está preparado, mas não traduzido. O botão EN avisa que a
+   versão está em preparação. A tradução do conteúdo técnico deve ser revisada por você.
+
+5) ARQUIVOS
+   index.html, case.html, about.html · css/style.css · js/*.js · data/*.json · assets/images/
