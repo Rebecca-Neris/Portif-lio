@@ -50,7 +50,7 @@
           h('p', { class: 'eyebrow red' }, c.ui.featured),
           h('h2', { class: 'h-lg', id: 'feat-title' }, project.title),
           h('p', { class: 'kicker' }, project.kicker),
-          h('p', { class: 'lead' }, project.intro),
+          h('p', { class: 'lead' }, project.featuredText || project.intro),
           h('div', { class: 'btn-row' },
             h('a', { class: 'btn', href: caseUrl(project.id) }, c.ui.readFull),
             h('a', { class: 'btn outline', href: caseUrl(project.id, true) }, App.icon('screen'), c.ui.presentation)
